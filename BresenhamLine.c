@@ -3,6 +3,7 @@
 #include <time.h>
 #include <stdlib.h>
 #include <math.h>
+
 // Track previously drawn pixels
 int prevXpixel[5000] = {0};
 int prevYpixel[5000] = {0};
